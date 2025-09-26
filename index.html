@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Heladería Percimón - Proyecto</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+
+  <!--logo y título central -->
+  <header class="encabezado">
+  <div class="encabezado-top">
+    <div class="logo">
+      <img src="img/logoPercimon_negro_.png" alt="Logo Heladería Percimón">
+    </div>
+    <div class="titulo-principal">
+      <h1>Helado de Yogurt</h1>
+    </div>
+    <div class="right-box"></div>
+  </div>
+  <!-- barra navegación -->
+  <nav class="menu-navegacion">
+    <ul>
+      <li><a href="https://www.percimon.com/cultura/" target="_blank">Inscripciones</a></li>
+      <li><a href="https://www.percimon.com/productos/" target="_blank">Programas</a></li>
+      <li><a href="https://domicilios.percimon.com/home" target="_blank">Cursos cortos</a></li>
+      <li><a href="https://www.percimon.com/trabaja-con-nosotros/" target="_blank">Formación empresarial</a></li>
+      <li><a href="https://www.percimon.com/contacto/" target="_blank">Contáctenos</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+  <!-- sección principal con 2 columnas -->
+  <main class="seccion-principal">
+    <!--  texto ybotón  -->
+    <aside class="seccion-promocion">
+      <div class="promocion-contenido"></div>
+         <div class="promo-texto">
+          <h2>Descubre el sabor único de Percimón</h2><br>
+          <p>Helados artesanales que endulzan tu vida, con sabores frescos y naturales.
+          <br><br>
+        </p>
+        <a class="promo-btn" href="https://www.percimon.com/contacto/" target="_blank">Contactanos</a>
+      </div>
+    </aside>
+
+    <!-- separador vertical y  helados destacados -->
+    <section class="seccion-destacados">
+      <h2>Helados destacados</h2>
+
+      <!-- contenedor con las cards -->
+      <div class="grid-destacados">
+        <article class="card" style="animation-delay: 0.2s;"> 
+            <a href="#videos">
+          <img src="img/Helado_Yogurt_1000x100.png" alt="Helado Yogurt"></a>
+        </article>
+
+        <article class="card " style="animation-delay: 0.6s;">
+            <a href="#videos">
+          <img src="img/Paletas_1000x1000.png" alt="paletas"></a>
+        </article>
+
+        <article class="card"style="animation-delay: 1s;">
+            <a href="#videos">
+          <img src="img/Helado_Almendras_1000x100.png" alt="Helado Helado_Almendras"></a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+<!-- sección heladera -->
+<section class="heladera">
+  <!-- Columna izquierda: Imagen -->
+  <div class="heladera-imagen">
+    <img src="img/heladera.png" alt="Foto de la heladera">
+  </div>
+
+  <div class="heladera-perfil">
+    <h2>María López</h2>
+    <p>
+      Especialista en helados artesanales y saludables. <br>
+      Con más de 10 años de experiencia en la enseñanza de repostería y heladería gourmet.
+    </p>
+  </div>
+
+  <div class="heladera-logros">
+    <h3>Logros</h3>
+    <p>
+      Ganadora del premio “Mejor Chef Heladera” 2024.<br>
+      Autora del libro “Sabores del Verano”.<br>
+      Formadora de más de 500 estudiantes en gastronomía.
+    </p>
+  </div>
+</section>
+
+
+<!-- sección Videos -->
+<section id="videos" class="videos">
+    <h2>Preparación de nuestros helados</h2>
+    <div class="videos-grid">
+        <div class="video">
+           <video  src="img/almendra.mp4" autoplay muted loop ></video>
+           <br>
+            <p>¡Descubre el sabor perfecto con nuestro suave helado a base de leche de almendras!Perfecto para quienes buscan una opción saludable.</p>
+        </div>
+        <div class="video">
+            <video  src="img/helado mixo.mp4" autoplay muted loop ></video>
+            <br>
+            <p>¡El verano sabe mejor! Con un delicioso Mixo de helado Maracuyá. Ideal para refrescar tu tarde. </p>
+        </div>
+        <div class="video">
+            <video  src="img/paletas.mp4" autoplay muted loop ></video>
+            <br>
+            <p>En esta barra de Paletas sobra sabor. Llegó la hora de ir a tu percimón más cercano y disfrutar tu Paleta favorita.</p>
+        </div>
+    </div>
+</section>
+
+<!-- pie de página -->
+<footer>
+    <div class="footer-grid">
+        <div>
+            <h3>De interés</h3>
+            <ul>
+                <li>Nuestra Historia</li><br>
+                <li>Sabores de Temporada</li><br>
+                <li>Promociones</li><br>
+                <li>Contáctanos</li>
+            </ul>
+        </div>
+        <div>
+            <h3>Portales</h3>
+            <ul>
+                <li>Pedidos Online</li><br>
+                <li>Eventos y Catering</li><br>
+                <li>Franquicias</li>
+            </ul>
+        </div>
+        <div>
+            <h3>Contacto</h3>
+            <p>📞 Teléfono: 123 456 789</p><br>
+            <p>📱 WhatsApp: 300 123 4567</p><br>
+            <p>✉️ Email: info@percimon.com</p>
+              <!-- redes sociales -->
+            <div class="footer-redes">
+                <a href="https://www.facebook.com/percimonhelados/?ref=_xav_ig_profile_page_web#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/reel/C7AFLPQOiyO/?hl=es" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/?lang=es" target="_blank"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+        
+    </div>
+
+</footer>
+
+
+</body>
+</html>
